@@ -19,6 +19,8 @@ Repósitório para implementação dos códigos desenvolvidos durante o **Bootca
 [**Inteligencia Artificial**](#inteligencia-artificial) |
 [**Intodução Lógica Programação**](#introdução-logica-programação) |
 [**Operadores**](#operadores) |
+[**Estruturas de Controle**](#estruturas-controle) |
+[**Funções**](#funções) |
 [**Desafios de Códigos**](#desafios-codigos) |
 [**Desafios de Projetos**](#desafios-projetos)
 
@@ -66,6 +68,17 @@ Repósitório para implementação dos códigos desenvolvidos durante o **Bootca
     - operadores relacionais
     - operadores lógicos
 
+<div id="estruturas-controle"></div>
+
+- [**Estruturas de Controle**](https://github.com/astorti/formacao-logica-programacao-DIO/tree/main/03-estruturas-de-controle)
+    - condicionais, switch case, estruturas de repetição (for, while, do-while)
+
+<div id="funções"></div>
+
+- [**Funções**](https://github.com/astorti/formacao-logica-programacao-DIO/tree/main/04-funcoes)
+    - Funções, Funções com parâmetros, Funções com retorno
+
+
 <div id="desafios-codigos"></div>
 
 - **Desafio de Código**
@@ -88,7 +101,14 @@ Repósitório para implementação dos códigos desenvolvidos durante o **Bootca
     - **Desafio 04: Preenchendo um Carrinho de Compras**: 
     Neste desafio, você irá simular um carrinho de compras. O usuário informará quantos produtos ele deseja adicionar ao carrinho e, em seguida, será solicitado que ele insira os nomes desses produtos. O programa deve encerrar automaticamente quando o número de produtos informados for atingido e exibir a lista final de itens no carrinho. **Entrada**: O primeiro número será a quantidade de produtos que o usuário deseja adicionar ao carrinho. Após isso, o programa solicitará os nomes dos produtos, um por um, até que o número de produtos informado seja atingido. **Saída**: O programa deve exibir a lista final de produtos no carrinho no seguinte formato: `Carrinho final: produto1, produto2`
 
+    - **Desafio 05: Frete Gratis?**:
+    O objetivo deste desafio é criar uma função simples que analisa o valor total de uma compra em um e-commerce e verifica se o cliente tem direito a frete grátis. Caso o valor da compra seja superior a R$ 150,00, o frete será gratuito. Caso contrário, será informado que o frete não está incluso. **Entrada**: A entrada será um número decimal que representa o valor total da compra. O valor da compra será fornecido em reais, como por exemplo 70.00 ou 149.99. Valor da compra em formato decimal (por exemplo, 70.00, 150.00, 149.99, etc). O valor será comparado com R$ 150,00 para determinar a elegibilidade para o frete grátis. **Saída**: A função deverá retornar uma das seguintes mensagens, dependendo do valor da compra: **1**: Se o valor da compra for superior a R$ 150,00, a saída será: `Você ganhou frete grátis!`. **2**: Se o valor da compra for igual ou inferior a R$ 150,00, a saída será: `Frete não incluso.`
+
+    - **Desafio 06: Calculadora de Cupons**:
+    Em algumas promoções de e-commerce, os clientes têm a opção de aplicar cupons de desconto. A missão é criar uma função que calcule o valor final da compra após aplicar um desconto, caso o cupom seja válido. Os cupons disponíveis são "DESCONTO10" (que aplica um desconto de 10%) e "DESCONTO20" (que aplica um desconto de 20%). Se o código do cupom não for válido, o valor da compra permanece inalterado. O resultado deve ser formatado conforme o padrão monetário brasileiro (R$ XX.XX). **Entrada**: A entrada consiste em dois valores: **1**: Um número decimal representando o valor da compra (por exemplo, 100.00). **2**: Uma string representando o código do cupom (por exemplo, "DESCONTO10" ou "DESCONTO20"). **Saída**: A saída deve ser uma string no formato: `Valor final da compra: R$ XX.XX`, onde XX.XX é o valor final após o desconto (caso haja).
+
 <div id="desafios-projetos"></div>
 
 - **Desafios de Projetos**
     - [Classificador de Nível de Herói](https://github.com/astorti/formacao-logica-programacao-DIO/tree/main/desafios/01-classificador-de-nivel-de-heroi)
+    - [Calculadora de Partidas Rankeadas](https://github.com/astorti/formacao-logica-programacao-DIO/tree/main/desafios/02-calculadora-de-partidas-rankeadas)
