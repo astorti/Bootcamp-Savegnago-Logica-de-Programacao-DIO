@@ -21,6 +21,7 @@ Repósitório para implementação dos códigos desenvolvidos durante o **Bootca
 [**Operadores**](#operadores) |
 [**Estruturas de Controle**](#estruturas-controle) |
 [**Funções**](#funções) |
+[**Computação em Nuvem**](#computacao-nuvem) |
 [**Desafios de Códigos**](#desafios-codigos) |
 [**Desafios de Projetos**](#desafios-projetos)
 
@@ -78,6 +79,32 @@ Repósitório para implementação dos códigos desenvolvidos durante o **Bootca
 - [**Funções**](https://github.com/astorti/formacao-logica-programacao-DIO/tree/main/04-funcoes)
     - Funções, Funções com parâmetros, Funções com retorno
 
+<div id="computacao-nuvem"></div>
+
+- **Computação em Nuvem**
+    - modelo de negócio: **as a service**
+    - ambiente **On Premise** vs ambiente **Cloud**
+    - hybrid model
+    - Infra as a Service (IaaS)
+        - Platform
+            - AWS
+            - Azure
+            - Oracle
+            - GCP (Google)
+    - Regions & Zones
+    - Benefícios da nuvem
+        - Alta disponibilidade
+        - Escalabilidade
+        - Previsibilidade
+        - Governança
+        - Elasticidade
+        - Confiabilidade
+        - Segurança
+        - Gerenciabilidade
+    - Tipos de serviços de nuvem
+        - IaaS (Infraestrutura como Serviço)
+        - PaaS (Plataforma com Serviço)
+        - Saas (Software como Serviço) 
 
 <div id="desafios-codigos"></div>
 
@@ -112,3 +139,7 @@ Repósitório para implementação dos códigos desenvolvidos durante o **Bootca
 - **Desafios de Projetos**
     - [Classificador de Nível de Herói](https://github.com/astorti/formacao-logica-programacao-DIO/tree/main/desafios/01-classificador-de-nivel-de-heroi)
     - [Calculadora de Partidas Rankeadas](https://github.com/astorti/formacao-logica-programacao-DIO/tree/main/desafios/02-calculadora-de-partidas-rankeadas)
+    - [Escrevendo as Classes de um Jogo](https://github.com/astorti/formacao-logica-programacao-DIO/tree/main/desafios/03-escrevendo-as-classes-de-um-jogo)
+
+    <hr>
+    <hr>
